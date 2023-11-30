@@ -74,6 +74,8 @@ Ook heb ik gebruik gemaakt van custom properties in mijn css om de huisstijl mak
 # Testen
 Ik de lighthouse test gedaan op mijn pagina, waar ik na een aantal aanpassingen een score van 100 op had, vervolgens heb ik geprobeerd met alleen mijn toetsenbord door de pagina te kunnen gaan, wat goed lukte. 
 
+![image](https://github.com/rutgerkock/look-and-feel-corporate-identity/assets/114153177/156b39d6-3a91-4996-84b1-fb95271dfb20)
+
 # Integreren
 De pagina staat live op GitHub pages.
 
